@@ -1,0 +1,35 @@
+# --- Python / Flask ---
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.env
+instance/
+instance/*
+
+# Logs
+app.log
+*.log
+
+# DB
+*.db
+*.sqlite3
+
+# --- Node.js / Tailwind ---
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.eslintcache
+
+# --- Build / Generados ---
+static/dist/output.css
+
+# --- IDEs / Editores ---
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# --- Migraciones ---
+migrations/
