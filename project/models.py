@@ -1,10 +1,7 @@
-#Importamos el objeto de la base de datos de __init__.py
 from . import db
 from flask_sqlalchemy import SQLAlchemy
-#Importamos la clase UserMixin y RoleMixin de  flask_security
 from flask_security import UserMixin, RoleMixin
  
-#Definiendo la tabla relacional
 users_roles = db.Table('users_roles',
     db.Column('userId', db.Integer, db.ForeignKey('user.id')),
     db.Column('roleId', db.Integer, db.ForeignKey('role.id')))
